@@ -19,6 +19,10 @@ npm run lint       # run ESLint
 
 To use Webpack instead of Turbopack: append `--webpack` to `dev` or `build`.
 
+## Skills
+
+Always use /frontend-design to design IU.
+
 ## Architecture
 
 - **Next.js 16** with the **App Router** (`app/` directory). No `pages/` router.
