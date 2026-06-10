@@ -16,4 +16,11 @@ https://github.com/Klerith/fernando-skills
 npx skills@latest add Klerith/fernando-skills
 ```
 
-## Hello World
+## Commands
+
+```bash
+npm run dev        # start dev server at http://localhost:3000 (Turbopack by default)
+npm run build      # production build (Turbopack by default)
+npm run start      # start production server
+npm run lint       # run ESLint
+```
